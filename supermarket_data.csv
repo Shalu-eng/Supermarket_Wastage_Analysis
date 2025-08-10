@@ -1,0 +1,26 @@
+Product_ID,Product_Name,Category,Quantity,Sold_Quantity,Purchase_Date,Expiry_Date,Price_Per_Unit,Remaining_Quantity,Days_To_Expiry,Is_Expired,Wasted_Quantity,Wasted_Value
+1,Milk,Dairy,100,90,2025-06-01,2025-08-05,30,10,-2,True,10,300
+2,Soap,Cleaning,60,45,2025-06-02,2025-09-01,25,15,25,False,0,0
+3,Shampoo,Personal Care,80,70,2025-06-03,2025-08-10,120,10,3,False,0,0
+4,Juice,Beverages,50,40,2025-06-04,2025-08-06,50,10,-1,True,10,500
+5,Butter,Dairy,70,55,2025-06-05,2025-08-15,60,15,8,False,0,0
+6,Toothpaste,Personal Care,90,75,2025-06-06,2025-09-10,40,15,34,False,0,0
+7,Biscuits,Snacks,120,100,2025-06-07,2025-08-20,20,20,13,False,0,0
+8,Rice,Grocery,200,180,2025-06-08,2026-01-01,45,20,147,False,0,0
+9,Wheat Flour,Grocery,150,120,2025-06-09,2025-12-01,42,30,116,False,0,0
+10,Detergent,Cleaning,85,70,2025-06-10,2025-09-05,35,15,29,False,0,0
+11,Oil,Grocery,100,85,2025-06-11,2026-01-10,100,15,156,False,0,0
+12,Salt,Grocery,110,100,2025-06-12,2026-01-15,20,10,161,False,0,0
+13,Sugar,Grocery,130,110,2025-06-13,2025-11-01,40,20,86,False,0,0
+14,Tea,Beverages,60,50,2025-06-14,2025-08-07,60,10,0,False,0,0
+15,Coffee,Beverages,55,40,2025-06-15,2025-08-12,80,15,5,False,0,0
+16,Face Cream,Personal Care,75,60,2025-06-16,2025-09-20,150,15,44,False,0,0
+17,Hand Wash,Cleaning,65,50,2025-06-17,2025-09-25,55,15,49,False,0,0
+18,Hand Sanitizer,Cleaning,70,55,2025-06-18,2025-09-30,70,15,54,False,0,0
+19,Toilet Cleaner,Cleaning,40,30,2025-06-19,2025-08-30,60,10,23,False,0,0
+20,Dishwash Gel,Cleaning,45,35,2025-06-20,2025-08-25,45,10,18,False,0,0
+21,Coconut Water,Beverages,35,30,2025-06-21,2025-08-10,35,5,3,False,0,0
+22,Paneer,Dairy,50,40,2025-06-22,2025-08-12,65,10,5,False,0,0
+23,Curd,Dairy,60,50,2025-06-23,2025-08-10,50,10,3,False,0,0
+24,Snacks,Snacks,90,70,2025-06-24,2025-08-15,30,20,8,False,0,0
+25,Energy Drink,Beverages,40,35,2025-06-25,2025-08-09,90,5,2,False,0,0
